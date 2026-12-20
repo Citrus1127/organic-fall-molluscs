@@ -58,3 +58,11 @@ Start with the [taxon index](species/index.md) to explore the available records.
 **This database is maintained as an independent resource and updated regularly.** New collection records, photographs and molecular resources are added as they become available. Existing entries are revised as identifications and taxonomic information are refined.
 
 [^background]: Bienhold, C., Pop Ristova, P., Wenzhöfer, F., Dittmar, T., & Boetius, A. (2013). [How deep-sea wood falls sustain chemosynthetic life](https://doi.org/10.1371/journal.pone.0053590). *PLoS ONE*, 8(1), e53590.
+
+## License
+
+Unless otherwise noted, original content in this repository is
+licensed under the MIT + NO CLAUDE License (MITNC-1.0).
+See [LICENSE](LICENSE) for the full terms.
+
+Third-party materials remain subject to their original licenses.
